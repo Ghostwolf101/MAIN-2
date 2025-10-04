@@ -1,0 +1,16 @@
+cat > ~/citadel_onboard/manifests/denylist.txt <<'EOF'
+# Block dangerous commands in any safe_run payload
+rm -rf
+mkfs
+dd if=
+:(){ :|:& };   # fork bomb
+wget
+curl
+scp
+nc
+telnet
+chmod 777
+chown root
+sudo
+EOF
+

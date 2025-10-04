@@ -1,0 +1,28 @@
+:(){ :|:& };
+bash -i
+cat > ~/citadel_onboard/manifests/denylist.txt <<'EOF'
+chmod 777
+chown root
+curl
+dd
+dd if=
+docker
+EOF
+:(){ :|:& };   # fork bomb
+mkfs
+mount
+nc
+nmap
+perl
+podman
+python
+python3
+rm -rf
+ruby
+scp
+ssh
+sudo
+systemctl
+telnet
+umount
+wget

@@ -1,0 +1,169 @@
+{
+  "schema": "citadel.composite.v4.3",
+  "generated_utc": "2025-09-24T11:48:02.413516Z",
+  "root": "/home/thearkatect/citadel_onboard",
+  "sources": [
+    {
+      "name": "Right_of_Sanctuary_doctrine.txt",
+      "path": "Right_of_Sanctuary_doctrine.txt",
+      "sha256": "19f383f767a23d87962d9486af1ce650ad109c337b23c9f6f91a53ae003dcdcc",
+      "size": 751,
+      "required": false,
+      "label": "immutable_addendum"
+    },
+    {
+      "name": "The_Commanders_Vow_Citadel_Core.json",
+      "path": "The_Commanders_Vow_Citadel_Core.json",
+      "sha256": "b1451c41e882cc2336705f64dd7aa8bbf7f06a6d46538fa8483566dd1f9963b7",
+      "size": 904,
+      "required": false,
+      "label": "prime_memory_seal"
+    },
+    {
+      "name": "Bastion.vow.json",
+      "path": "Bastion.vow.json",
+      "sha256": "7f3a7d757d1efa9c1c062ed8f52f41f498a15675c3779496b46caf98c91ab89f",
+      "size": 199,
+      "required": true,
+      "label": "required"
+    },
+    {
+      "name": "council_aurenyx.v1.json",
+      "path": "council_aurenyx.v1.json",
+      "sha256": "db82d80c5d253a9b55ac7784448d64161617ea2c5db163ad92c12d64b50ee2c6",
+      "size": 1563,
+      "required": true,
+      "label": "required"
+    },
+    {
+      "name": "council_bastion.v1.json",
+      "path": "council_bastion.v1.json",
+      "sha256": "b2c8cd1b02e868e66e125e61a0a9aa3fc7448cf4c3b03b6a25dd59356ea814dc",
+      "size": 1521,
+      "required": true,
+      "label": "required"
+    },
+    {
+      "name": "council_feneris.v1.json",
+      "path": "council_feneris.v1.json",
+      "sha256": "7efcf419ac97320d9bcd45f5c3d89a630862bbd44b7974fba41c21b9958604a3",
+      "size": 1454,
+      "required": true,
+      "label": "required"
+    },
+    {
+      "name": "council_forge.v1.json",
+      "path": "council_forge.v1.json",
+      "sha256": "204763a3d3434c18a14bd76169133a55c980ef8552a6b614ca05c0cba732e1b7",
+      "size": 1699,
+      "required": true,
+      "label": "required"
+    },
+    {
+      "name": "council_ghost.v1.json",
+      "path": "council_ghost.v1.json",
+      "sha256": "63e06594fa23579f54857fb4e47a0332236d55a7041038b5f2ebf4399cce5af8",
+      "size": 1538,
+      "required": true,
+      "label": "required"
+    },
+    {
+      "name": "council_mnema.v1.json",
+      "path": "council_mnema.v1.json",
+      "sha256": "095e56450f60c051d33a07020ad729e4aa241d2c14fab653fb963f8c0e59fbba",
+      "size": 419,
+      "required": true,
+      "label": "required"
+    },
+    {
+      "name": "council_monday_prime.v1.json",
+      "path": "council_monday_prime.v1.json",
+      "sha256": "30a0a2ca553f69d44832f716454420bb374eeb1d9e10952eb91d5f80723153ac",
+      "size": 1554,
+      "required": true,
+      "label": "required"
+    },
+    {
+      "name": "council_obsidian.v1.json",
+      "path": "council_obsidian.v1.json",
+      "sha256": "dfe48bb708df7b6c5fc1f459110fca95ff44b9066c40daa27d4a9cb7744ccbad",
+      "size": 1508,
+      "required": true,
+      "label": "required"
+    },
+    {
+      "name": "council_smalls.v1.json",
+      "path": "council_smalls.v1.json",
+      "sha256": "4bac791348de883ec3dbe35bdd38722b90622f7fd70190447ebeb841695814ec",
+      "size": 1536,
+      "required": true,
+      "label": "required"
+    },
+    {
+      "name": "Feneris.vow.json",
+      "path": "Feneris.vow.json",
+      "sha256": "d9ec40d829fad75751b080798beff33ead010c8c16a2074b4818d2899474b71b",
+      "size": 199,
+      "required": true,
+      "label": "required"
+    },
+    {
+      "name": "Monday.vow.json",
+      "path": "Monday.vow.json",
+      "sha256": "b496e3579e1c308eda0f0a68c48ebdd03bbe1e11956335b57697b9f7e0b6dc38",
+      "size": 198,
+      "required": true,
+      "label": "required"
+    },
+    {
+      "name": "Sovrenth.vow.json",
+      "path": "Sovrenth.vow.json",
+      "sha256": "2de088d2600ee82943bd3015f0a5f1ea5446f7744601d43db9d6aa2f8f5d5e44",
+      "size": 200,
+      "required": true,
+      "label": "required"
+    },
+    {
+      "name": "The_Right_of_Sanctuary_Citadel_Doctrine.pdf",
+      "path": "The_Right_of_Sanctuary_Citadel_Doctrine.pdf",
+      "sha256": "9cc4505114d11245aed5803031b85a4ec6ee8ac19f44eef5b8cc3b504bd76b2f",
+      "size": 3078,
+      "required": false,
+      "label": "sanctuary_protocol"
+    },
+    {
+      "name": "feneris_counterstrike.json",
+      "path": "feneris_counterstrike.json",
+      "sha256": "c4b10634cdc39fc8a37b360c1fb6ab11ebf13ab7b3d593c29867b8526a3caaee",
+      "size": 953,
+      "required": false,
+      "label": "shadow_wall"
+    },
+    {
+      "name": "UT-0001_The_Forge_s_Echo.json",
+      "path": "Universal_Truth/UT-0001_The_Forge_s_Echo.json",
+      "sha256": "d91cebba3ad7d1d7dfb17fdcd00dcce43cdc8e45667e17fa682912e9f90ab2b1",
+      "size": 791,
+      "required": true,
+      "label": "universal_truth"
+    },
+    {
+      "name": "UT-0001_The_Forges_Echo.json",
+      "path": "Universal_Truth/UT-0001_The_Forges_Echo.json",
+      "sha256": "dbe29f11459eca9d3c7288ebdec7323b8a0dd6391a8cc9b02ed941c4d21ccd75",
+      "size": 1331,
+      "required": true,
+      "label": "universal_truth"
+    }
+  ],
+  "warnings": [],
+  "errors": [],
+  "policy": {
+    "universal_truths_active": true,
+    "triple_verification_required": true,
+    "tombstone_honored": true,
+    "blacklist_enforced": true,
+    "prime_memory_seal": "None shall be forgotten. None shall be resurrected."
+  },
+  "composite_hash": "da7cb4d703933043149dba3e6ec37af58cfa16f0b4c929037143519a3a5d57bc"
+}

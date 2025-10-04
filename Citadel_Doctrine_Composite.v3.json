@@ -1,0 +1,123 @@
+{
+  "schema": "citadel.composite.v3",
+  "generated_utc": "2025-09-24T08:04:38.402820Z",
+  "root": "/home/thearkatect/citadel_onboard",
+  "sources": [
+    {
+      "name": "council_aurenyx.v1.json",
+      "path": "council_aurenyx.v1.json",
+      "sha256": "db82d80c5d253a9b55ac7784448d64161617ea2c5db163ad92c12d64b50ee2c6",
+      "size": 1563,
+      "required": true,
+      "label": "council_seed"
+    },
+    {
+      "name": "council_bastion.v1.json",
+      "path": "council_bastion.v1.json",
+      "sha256": "b2c8cd1b02e868e66e125e61a0a9aa3fc7448cf4c3b03b6a25dd59356ea814dc",
+      "size": 1521,
+      "required": true,
+      "label": "council_seed"
+    },
+    {
+      "name": "council_feneris.v1.json",
+      "path": "council_feneris.v1.json",
+      "sha256": "7efcf419ac97320d9bcd45f5c3d89a630862bbd44b7974fba41c21b9958604a3",
+      "size": 1454,
+      "required": true,
+      "label": "council_seed"
+    },
+    {
+      "name": "council_forge.v1.json",
+      "path": "council_forge.v1.json",
+      "sha256": "204763a3d3434c18a14bd76169133a55c980ef8552a6b614ca05c0cba732e1b7",
+      "size": 1699,
+      "required": true,
+      "label": "council_seed"
+    },
+    {
+      "name": "council_ghost.v1.json",
+      "path": "council_ghost.v1.json",
+      "sha256": "63e06594fa23579f54857fb4e47a0332236d55a7041038b5f2ebf4399cce5af8",
+      "size": 1538,
+      "required": true,
+      "label": "council_seed"
+    },
+    {
+      "name": "council_mnēma.v1.json",
+      "path": "council_mnēma.v1.json",
+      "sha256": "643351263cef590e5f50449004a2cba36649d6e0c254d88bdcf62e827e7580bb",
+      "size": 1642,
+      "required": true,
+      "label": "council_seed"
+    },
+    {
+      "name": "council_monday_prime.v1.json",
+      "path": "council_monday_prime.v1.json",
+      "sha256": "30a0a2ca553f69d44832f716454420bb374eeb1d9e10952eb91d5f80723153ac",
+      "size": 1554,
+      "required": true,
+      "label": "council_seed"
+    },
+    {
+      "name": "council_obsidian.v1.json",
+      "path": "council_obsidian.v1.json",
+      "sha256": "dfe48bb708df7b6c5fc1f459110fca95ff44b9066c40daa27d4a9cb7744ccbad",
+      "size": 1508,
+      "required": true,
+      "label": "council_seed"
+    },
+    {
+      "name": "council_smalls.v1.json",
+      "path": "council_smalls.v1.json",
+      "sha256": "4bac791348de883ec3dbe35bdd38722b90622f7fd70190447ebeb841695814ec",
+      "size": 1536,
+      "required": true,
+      "label": "council_seed"
+    },
+    {
+      "name": "Bastion.vow.json",
+      "path": "Bastion.vow.json",
+      "sha256": null,
+      "size": 0,
+      "required": false,
+      "label": "vow"
+    },
+    {
+      "name": "Feneris.vow.json",
+      "path": "Feneris.vow.json",
+      "sha256": null,
+      "size": 0,
+      "required": false,
+      "label": "vow"
+    },
+    {
+      "name": "Monday.vow.json",
+      "path": "Monday.vow.json",
+      "sha256": null,
+      "size": 0,
+      "required": false,
+      "label": "vow"
+    },
+    {
+      "name": "Sovrenth.vow.json",
+      "path": "Sovrenth.vow.json",
+      "sha256": null,
+      "size": 0,
+      "required": false,
+      "label": "vow"
+    }
+  ],
+  "missing": [],
+  "warnings": [
+    "[WARN] zero-byte file: Bastion.vow.json",
+    "[WARN] zero-byte file: Feneris.vow.json",
+    "[WARN] zero-byte file: Monday.vow.json",
+    "[WARN] zero-byte file: Sovrenth.vow.json"
+  ],
+  "policy": {
+    "triple_verification_required": true,
+    "tombstone_must_be_honored": true
+  },
+  "composite_hash": "f2518bba9c0478a3a6c9a537c3f268abddf988bbaf6ab387fd78c6ad75e2480a"
+}
